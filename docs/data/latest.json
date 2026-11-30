@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-11-30T01:57:04Z",
+ "generated_utc": "2026-11-30T11:43:06Z",
  "gw": 12,
  "next_deadline": "2026-12-01T18:30:00Z",
  "entry": {
   "gw_points": 55,
   "total": 791,
-  "overall_rank": 100074
+  "overall_rank": 101356
  },
  "league": [
   {
@@ -139,8 +139,8 @@
    "entry": 2942185,
    "team": "House",
    "manager": "Praveen Hosdrug",
-   "gw": 56,
-   "total": 687,
+   "gw": 63,
+   "total": 694,
    "last_rank": 17
   },
   {
@@ -184,8 +184,8 @@
    "entry": 7810137,
    "team": "Ganpati Bappa Morya",
    "manager": "Tushar Panchal",
-   "gw": 59,
-   "total": 605,
+   "gw": 60,
+   "total": 606,
    "last_rank": 20
   }
  ],
