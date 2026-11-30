@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-11-29T19:19:22Z",
+ "generated_utc": "2026-11-30T01:57:04Z",
  "gw": 12,
  "next_deadline": "2026-12-01T18:30:00Z",
  "entry": {
   "gw_points": 55,
   "total": 791,
-  "overall_rank": 99999
+  "overall_rank": 100074
  },
  "league": [
   {
@@ -136,21 +136,21 @@
   },
   {
    "rank": 15,
+   "entry": 2942185,
+   "team": "House",
+   "manager": "Praveen Hosdrug",
+   "gw": 56,
+   "total": 687,
+   "last_rank": 17
+  },
+  {
+   "rank": 16,
    "entry": 1315673,
    "team": "Ramurai Push",
    "manager": "Sid Damle",
    "gw": 47,
    "total": 686,
    "last_rank": 16
-  },
-  {
-   "rank": 16,
-   "entry": 2942185,
-   "team": "House",
-   "manager": "Praveen Hosdrug",
-   "gw": 54,
-   "total": 685,
-   "last_rank": 17
   },
   {
    "rank": 17,
