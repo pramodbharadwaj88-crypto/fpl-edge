@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-01T21:15:31Z",
+ "generated_utc": "2026-12-02T16:51:16Z",
  "gw": 13,
  "next_deadline": "2026-12-05T11:00:00Z",
  "entry": {
   "gw_points": 0,
   "total": 791,
-  "overall_rank": 102562
+  "overall_rank": 109054
  },
  "league": [
   {
@@ -40,8 +40,8 @@
    "entry": 5432670,
    "team": "Babuchak's XI",
    "manager": "Aditya Mehta",
-   "gw": 1,
-   "total": 761,
+   "gw": 10,
+   "total": 770,
    "last_rank": 4
   },
   {
@@ -67,8 +67,8 @@
    "entry": 2734531,
    "team": "Grim's XI",
    "manager": "Vikram B",
-   "gw": 3,
-   "total": 752,
+   "gw": 8,
+   "total": 757,
    "last_rank": 7
   },
   {
@@ -175,8 +175,8 @@
    "entry": 2108081,
    "team": "Gunners11",
    "manager": "Karan Mankodi",
-   "gw": 2,
-   "total": 646,
+   "gw": 11,
+   "total": 655,
    "last_rank": 19
   },
   {
