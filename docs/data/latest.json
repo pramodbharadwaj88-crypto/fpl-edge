@@ -1,20 +1,29 @@
 {
- "generated_utc": "2026-12-02T16:51:16Z",
+ "generated_utc": "2026-12-03T18:51:02Z",
  "gw": 13,
  "next_deadline": "2026-12-05T11:00:00Z",
  "entry": {
-  "gw_points": 0,
-  "total": 791,
-  "overall_rank": 109054
+  "gw_points": 58,
+  "total": 849,
+  "overall_rank": 55972
  },
  "league": [
   {
    "rank": 1,
+   "entry": 3314291,
+   "team": "YehBaburaoKaStyleHai",
+   "manager": "Pramod B",
+   "gw": 58,
+   "total": 849,
+   "last_rank": 2
+  },
+  {
+   "rank": 2,
    "entry": 5289,
    "team": "Devil's Own XI",
    "manager": "Chandan Gupta",
-   "gw": 0,
-   "total": 792,
+   "gw": 39,
+   "total": 831,
    "last_rank": 1
   },
   {
@@ -22,44 +31,35 @@
    "entry": 2875701,
    "team": "One Last Season",
    "manager": "Saurabh Kharkar",
-   "gw": 1,
-   "total": 791,
+   "gw": 41,
+   "total": 831,
    "last_rank": 3
   },
   {
-   "rank": 3,
-   "entry": 3314291,
-   "team": "YehBaburaoKaStyleHai",
-   "manager": "Pramod B",
-   "gw": 0,
-   "total": 791,
-   "last_rank": 2
-  },
-  {
    "rank": 4,
-   "entry": 5432670,
-   "team": "Babuchak's XI",
-   "manager": "Aditya Mehta",
-   "gw": 10,
-   "total": 770,
-   "last_rank": 4
-  },
-  {
-   "rank": 5,
    "entry": 5445035,
    "team": "Xabi to Win",
    "manager": "Raj Desai",
-   "gw": 0,
-   "total": 759,
+   "gw": 46,
+   "total": 805,
    "last_rank": 5
+  },
+  {
+   "rank": 5,
+   "entry": 5432670,
+   "team": "Babuchak's XI",
+   "manager": "Aditya Mehta",
+   "gw": 41,
+   "total": 801,
+   "last_rank": 4
   },
   {
    "rank": 6,
    "entry": 2894511,
    "team": "Goal Of Duty",
    "manager": "Nirav Patel",
-   "gw": 0,
-   "total": 758,
+   "gw": 43,
+   "total": 801,
    "last_rank": 6
   },
   {
@@ -67,8 +67,8 @@
    "entry": 2734531,
    "team": "Grim's XI",
    "manager": "Vikram B",
-   "gw": 8,
-   "total": 757,
+   "gw": 49,
+   "total": 798,
    "last_rank": 7
   },
   {
@@ -76,8 +76,8 @@
    "entry": 2873635,
    "team": "ManutdForever7",
    "manager": "zoheb lalani",
-   "gw": 1,
-   "total": 741,
+   "gw": 55,
+   "total": 795,
    "last_rank": 8
   },
   {
@@ -85,8 +85,8 @@
    "entry": 6246591,
    "team": "Lawade Na Bhojyam",
    "manager": "Faraz Virani",
-   "gw": 1,
-   "total": 735,
+   "gw": 38,
+   "total": 772,
    "last_rank": 9
   },
   {
@@ -94,35 +94,35 @@
    "entry": 4749698,
    "team": "Jungle_King",
    "manager": "Pankit Khant",
-   "gw": 0,
-   "total": 727,
+   "gw": 36,
+   "total": 763,
    "last_rank": 10
   },
   {
    "rank": 11,
-   "entry": 2798588,
-   "team": "Manchester United FC",
-   "manager": "Ali Babwani",
-   "gw": 0,
-   "total": 720,
-   "last_rank": 11
-  },
-  {
-   "rank": 12,
    "entry": 7499007,
    "team": "Nuksan FC",
    "manager": "Mustansir Lokhandwala",
-   "gw": 0,
-   "total": 717,
+   "gw": 42,
+   "total": 759,
    "last_rank": 12
+  },
+  {
+   "rank": 12,
+   "entry": 2798588,
+   "team": "Manchester United FC",
+   "manager": "Ali Babwani",
+   "gw": 39,
+   "total": 759,
+   "last_rank": 11
   },
   {
    "rank": 13,
    "entry": 4387682,
    "team": "Tappu Ke Papa",
    "manager": "Hursh Anandwala",
-   "gw": 0,
-   "total": 711,
+   "gw": 46,
+   "total": 757,
    "last_rank": 13
   },
   {
@@ -130,44 +130,44 @@
    "entry": 5363619,
    "team": "Galactic FC",
    "manager": "Vaikrant Pandav",
-   "gw": 0,
-   "total": 701,
+   "gw": 39,
+   "total": 740,
    "last_rank": 14
   },
   {
    "rank": 15,
-   "entry": 2942185,
-   "team": "House",
-   "manager": "Praveen Hosdrug",
-   "gw": 0,
-   "total": 694,
-   "last_rank": 15
-  },
-  {
-   "rank": 16,
-   "entry": 1315673,
-   "team": "Ramurai Push",
-   "manager": "Sid Damle",
-   "gw": 0,
-   "total": 686,
-   "last_rank": 16
-  },
-  {
-   "rank": 17,
    "entry": 7312337,
    "team": "KhayegaKela",
    "manager": "Jayneel Parikh",
-   "gw": 0,
-   "total": 680,
+   "gw": 56,
+   "total": 736,
    "last_rank": 17
+  },
+  {
+   "rank": 16,
+   "entry": 2942185,
+   "team": "House",
+   "manager": "Praveen Hosdrug",
+   "gw": 36,
+   "total": 730,
+   "last_rank": 15
+  },
+  {
+   "rank": 17,
+   "entry": 1315673,
+   "team": "Ramurai Push",
+   "manager": "Sid Damle",
+   "gw": 39,
+   "total": 725,
+   "last_rank": 16
   },
   {
    "rank": 18,
    "entry": 4709922,
    "team": "Flames",
    "manager": "Nirav Tony",
-   "gw": 0,
-   "total": 670,
+   "gw": 36,
+   "total": 706,
    "last_rank": 18
   },
   {
@@ -175,8 +175,8 @@
    "entry": 2108081,
    "team": "Gunners11",
    "manager": "Karan Mankodi",
-   "gw": 11,
-   "total": 655,
+   "gw": 46,
+   "total": 690,
    "last_rank": 19
   },
   {
@@ -184,8 +184,8 @@
    "entry": 7810137,
    "team": "Ganpati Bappa Morya",
    "manager": "Tushar Panchal",
-   "gw": 0,
-   "total": 606,
+   "gw": 60,
+   "total": 666,
    "last_rank": 20
   }
  ],
@@ -197,7 +197,7 @@
    "mult": 1,
    "cap": false,
    "vice": false,
-   "points": 0
+   "points": 10
   },
   {
    "name": "Van Hecke",
@@ -213,7 +213,7 @@
    "mult": 1,
    "cap": false,
    "vice": false,
-   "points": 0
+   "points": 5
   },
   {
    "name": "Silva",
@@ -221,7 +221,7 @@
    "mult": 1,
    "cap": false,
    "vice": false,
-   "points": 0
+   "points": 9
   },
   {
    "name": "Palmer",
@@ -229,7 +229,7 @@
    "mult": 1,
    "cap": false,
    "vice": false,
-   "points": 0
+   "points": 2
   },
   {
    "name": "Groß",
@@ -237,7 +237,7 @@
    "mult": 1,
    "cap": false,
    "vice": false,
-   "points": 0
+   "points": 3
   },
   {
    "name": "Rogers",
@@ -245,7 +245,7 @@
    "mult": 1,
    "cap": false,
    "vice": true,
-   "points": 0
+   "points": 2
   },
   {
    "name": "Gibbs-White",
@@ -253,7 +253,7 @@
    "mult": 1,
    "cap": false,
    "vice": false,
-   "points": 0
+   "points": 8
   },
   {
    "name": "Tavernier",
@@ -261,7 +261,7 @@
    "mult": 1,
    "cap": false,
    "vice": false,
-   "points": 0
+   "points": 1
   },
   {
    "name": "N.Jackson",
@@ -269,7 +269,7 @@
    "mult": 1,
    "cap": false,
    "vice": false,
-   "points": 0
+   "points": 2
   },
   {
    "name": "Haaland",
@@ -277,7 +277,7 @@
    "mult": 2,
    "cap": true,
    "vice": false,
-   "points": 0
+   "points": 8
   },
   {
    "name": "Bentley",
@@ -301,7 +301,7 @@
    "mult": 0,
    "cap": false,
    "vice": false,
-   "points": 0
+   "points": 5
   },
   {
    "name": "Muharemović",
@@ -309,7 +309,7 @@
    "mult": 0,
    "cap": false,
    "vice": false,
-   "points": 0
+   "points": 1
   }
  ]
 }
