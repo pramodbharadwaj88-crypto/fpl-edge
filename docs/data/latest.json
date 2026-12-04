@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-03T18:51:02Z",
+ "generated_utc": "2026-12-04T09:56:35Z",
  "gw": 13,
  "next_deadline": "2026-12-05T11:00:00Z",
  "entry": {
   "gw_points": 58,
   "total": 849,
-  "overall_rank": 55972
+  "overall_rank": 60630
  },
  "league": [
   {
@@ -49,12 +49,21 @@
    "entry": 5432670,
    "team": "Babuchak's XI",
    "manager": "Aditya Mehta",
-   "gw": 41,
-   "total": 801,
+   "gw": 44,
+   "total": 804,
    "last_rank": 4
   },
   {
    "rank": 6,
+   "entry": 2734531,
+   "team": "Grim's XI",
+   "manager": "Vikram B",
+   "gw": 52,
+   "total": 801,
+   "last_rank": 7
+  },
+  {
+   "rank": 7,
    "entry": 2894511,
    "team": "Goal Of Duty",
    "manager": "Nirav Patel",
@@ -63,21 +72,12 @@
    "last_rank": 6
   },
   {
-   "rank": 7,
-   "entry": 2734531,
-   "team": "Grim's XI",
-   "manager": "Vikram B",
-   "gw": 49,
-   "total": 798,
-   "last_rank": 7
-  },
-  {
    "rank": 8,
    "entry": 2873635,
    "team": "ManutdForever7",
    "manager": "zoheb lalani",
-   "gw": 55,
-   "total": 795,
+   "gw": 58,
+   "total": 798,
    "last_rank": 8
   },
   {
@@ -100,21 +100,21 @@
   },
   {
    "rank": 11,
+   "entry": 2798588,
+   "team": "Manchester United FC",
+   "manager": "Ali Babwani",
+   "gw": 43,
+   "total": 763,
+   "last_rank": 11
+  },
+  {
+   "rank": 12,
    "entry": 7499007,
    "team": "Nuksan FC",
    "manager": "Mustansir Lokhandwala",
    "gw": 42,
    "total": 759,
    "last_rank": 12
-  },
-  {
-   "rank": 12,
-   "entry": 2798588,
-   "team": "Manchester United FC",
-   "manager": "Ali Babwani",
-   "gw": 39,
-   "total": 759,
-   "last_rank": 11
   },
   {
    "rank": 13,
@@ -157,8 +157,8 @@
    "entry": 1315673,
    "team": "Ramurai Push",
    "manager": "Sid Damle",
-   "gw": 39,
-   "total": 725,
+   "gw": 40,
+   "total": 726,
    "last_rank": 16
   },
   {
