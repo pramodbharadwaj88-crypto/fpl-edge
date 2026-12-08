@@ -77,6 +77,12 @@
    "my": 58,
    "model": null,
    "delta": null
+  },
+  {
+   "gw": 14,
+   "my": 51,
+   "model": null,
+   "delta": null
   }
  ],
  "cumulative_delta": 0
