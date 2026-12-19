@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-19T18:29:05Z",
+ "generated_utc": "2026-12-19T22:13:28Z",
  "gw": 16,
  "next_deadline": "2026-12-26T11:00:00Z",
  "entry": {
   "gw_points": 51,
   "total": 1016,
-  "overall_rank": 108149
+  "overall_rank": 110678
  },
  "league": [
   {
@@ -40,8 +40,8 @@
    "entry": 5432670,
    "team": "Babuchak's XI",
    "manager": "Aditya Mehta",
-   "gw": 64,
-   "total": 976,
+   "gw": 65,
+   "total": 977,
    "last_rank": 6
   },
   {
@@ -58,8 +58,8 @@
    "entry": 5445035,
    "team": "Xabi to Win",
    "manager": "Raj Desai",
-   "gw": 34,
-   "total": 961,
+   "gw": 35,
+   "total": 962,
    "last_rank": 5
   },
   {
@@ -85,8 +85,8 @@
    "entry": 6246591,
    "team": "Lawade Na Bhojyam",
    "manager": "Faraz Virani",
-   "gw": 65,
-   "total": 943,
+   "gw": 66,
+   "total": 944,
    "last_rank": 11
   },
   {
@@ -139,8 +139,8 @@
    "entry": 1315673,
    "team": "Ramurai Push",
    "manager": "Sid Damle",
-   "gw": 54,
-   "total": 891,
+   "gw": 55,
+   "total": 892,
    "last_rank": 18
   },
   {
@@ -148,27 +148,27 @@
    "entry": 2942185,
    "team": "House",
    "manager": "Praveen Hosdrug",
-   "gw": 38,
-   "total": 879,
+   "gw": 39,
+   "total": 880,
    "last_rank": 15
   },
   {
    "rank": 17,
+   "entry": 5363619,
+   "team": "Galactic FC",
+   "manager": "Vaikrant Pandav",
+   "gw": 29,
+   "total": 878,
+   "last_rank": 14
+  },
+  {
+   "rank": 18,
    "entry": 4709922,
    "team": "Flames",
    "manager": "Nirav Tony",
    "gw": 39,
    "total": 877,
    "last_rank": 16
-  },
-  {
-   "rank": 18,
-   "entry": 5363619,
-   "team": "Galactic FC",
-   "manager": "Vaikrant Pandav",
-   "gw": 27,
-   "total": 876,
-   "last_rank": 14
   },
   {
    "rank": 19,
@@ -184,8 +184,8 @@
    "entry": 7810137,
    "team": "Ganpati Bappa Morya",
    "manager": "Tushar Panchal",
-   "gw": 46,
-   "total": 811,
+   "gw": 49,
+   "total": 814,
    "last_rank": 20
   }
  ],
@@ -309,7 +309,7 @@
    "mult": 0,
    "cap": false,
    "vice": false,
-   "points": 1
+   "points": 3
   }
  ]
 }
