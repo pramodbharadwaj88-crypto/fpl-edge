@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-22T09:00:05Z",
+ "generated_utc": "2026-12-22T16:52:13Z",
  "gw": 16,
  "next_deadline": "2026-12-26T11:00:00Z",
  "entry": {
   "gw_points": 87,
   "total": 1052,
-  "overall_rank": 93395
+  "overall_rank": 97950
  },
  "league": [
   {
@@ -31,8 +31,8 @@
    "entry": 2875701,
    "team": "One Last Season",
    "manager": "Saurabh Kharkar",
-   "gw": 82,
-   "total": 1012,
+   "gw": 85,
+   "total": 1015,
    "last_rank": 3
   },
   {
@@ -55,6 +55,15 @@
   },
   {
    "rank": 6,
+   "entry": 5445035,
+   "team": "Xabi to Win",
+   "manager": "Raj Desai",
+   "gw": 70,
+   "total": 997,
+   "last_rank": 5
+  },
+  {
+   "rank": 7,
    "entry": 7499007,
    "team": "Nuksan FC",
    "manager": "Mustansir Lokhandwala",
@@ -63,21 +72,12 @@
    "last_rank": 9
   },
   {
-   "rank": 7,
-   "entry": 5445035,
-   "team": "Xabi to Win",
-   "manager": "Raj Desai",
-   "gw": 67,
-   "total": 994,
-   "last_rank": 5
-  },
-  {
    "rank": 8,
    "entry": 2894511,
    "team": "Goal Of Duty",
    "manager": "Nirav Patel",
-   "gw": 55,
-   "total": 989,
+   "gw": 57,
+   "total": 991,
    "last_rank": 2
   },
   {
@@ -94,8 +94,8 @@
    "entry": 2873635,
    "team": "ManutdForever7",
    "manager": "zoheb lalani",
-   "gw": 78,
-   "total": 973,
+   "gw": 79,
+   "total": 974,
    "last_rank": 8
   },
   {
@@ -103,8 +103,8 @@
    "entry": 2734531,
    "team": "Grim's XI",
    "manager": "Vikram B",
-   "gw": 70,
-   "total": 958,
+   "gw": 74,
+   "total": 962,
    "last_rank": 10
   },
   {
@@ -112,8 +112,8 @@
    "entry": 4749698,
    "team": "Jungle_King",
    "manager": "Pankit Khant",
-   "gw": 77,
-   "total": 941,
+   "gw": 79,
+   "total": 943,
    "last_rank": 13
   },
   {
@@ -148,8 +148,8 @@
    "entry": 1315673,
    "team": "Ramurai Push",
    "manager": "Sid Damle",
-   "gw": 73,
-   "total": 910,
+   "gw": 74,
+   "total": 911,
    "last_rank": 18
   },
   {
@@ -157,8 +157,8 @@
    "entry": 5363619,
    "team": "Galactic FC",
    "manager": "Vaikrant Pandav",
-   "gw": 58,
-   "total": 907,
+   "gw": 61,
+   "total": 910,
    "last_rank": 14
   },
   {
@@ -166,8 +166,8 @@
    "entry": 2942185,
    "team": "House",
    "manager": "Praveen Hosdrug",
-   "gw": 65,
-   "total": 906,
+   "gw": 67,
+   "total": 908,
    "last_rank": 15
   },
   {
