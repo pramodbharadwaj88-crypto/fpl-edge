@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-28T08:19:00Z",
+ "generated_utc": "2026-12-28T20:05:45Z",
  "gw": 17,
  "next_deadline": "2026-12-29T18:00:00Z",
  "entry": {
   "gw_points": 63,
   "total": 1115,
-  "overall_rank": 117402
+  "overall_rank": 119973
  },
  "league": [
   {
@@ -37,21 +37,21 @@
   },
   {
    "rank": 4,
+   "entry": 2875701,
+   "team": "One Last Season",
+   "manager": "Saurabh Kharkar",
+   "gw": 63,
+   "total": 1078,
+   "last_rank": 3
+  },
+  {
+   "rank": 5,
    "entry": 7499007,
    "team": "Nuksan FC",
    "manager": "Mustansir Lokhandwala",
    "gw": 75,
    "total": 1070,
    "last_rank": 7
-  },
-  {
-   "rank": 5,
-   "entry": 2875701,
-   "team": "One Last Season",
-   "manager": "Saurabh Kharkar",
-   "gw": 54,
-   "total": 1069,
-   "last_rank": 3
   },
   {
    "rank": 6,
@@ -121,8 +121,8 @@
    "entry": 4387682,
    "team": "Tappu Ke Papa",
    "manager": "Hursh Anandwala",
-   "gw": 60,
-   "total": 1001,
+   "gw": 61,
+   "total": 1002,
    "last_rank": 13
   },
   {
@@ -157,12 +157,21 @@
    "entry": 2942185,
    "team": "House",
    "manager": "Praveen Hosdrug",
-   "gw": 66,
-   "total": 974,
+   "gw": 67,
+   "total": 975,
    "last_rank": 18
   },
   {
    "rank": 18,
+   "entry": 5363619,
+   "team": "Galactic FC",
+   "manager": "Vaikrant Pandav",
+   "gw": 63,
+   "total": 973,
+   "last_rank": 17
+  },
+  {
+   "rank": 19,
    "entry": 1315673,
    "team": "Ramurai Push",
    "manager": "Sid Damle",
@@ -171,21 +180,12 @@
    "last_rank": 16
   },
   {
-   "rank": 19,
-   "entry": 5363619,
-   "team": "Galactic FC",
-   "manager": "Vaikrant Pandav",
-   "gw": 60,
-   "total": 970,
-   "last_rank": 17
-  },
-  {
    "rank": 20,
    "entry": 7810137,
    "team": "Ganpati Bappa Morya",
    "manager": "Tushar Panchal",
-   "gw": 50,
-   "total": 871,
+   "gw": 53,
+   "total": 874,
    "last_rank": 20
   }
  ],
