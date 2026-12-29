@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-29T11:09:59Z",
- "gw": 17,
- "next_deadline": "2026-12-29T18:00:00Z",
+ "generated_utc": "2026-12-29T18:53:40Z",
+ "gw": 18,
+ "next_deadline": "2027-01-01T18:30:00Z",
  "entry": {
-  "gw_points": 63,
+  "gw_points": 0,
   "total": 1115,
-  "overall_rank": 119974
+  "overall_rank": 119325
  },
  "league": [
   {
@@ -13,7 +13,7 @@
    "entry": 3314291,
    "team": "YehBaburaoKaStyleHai",
    "manager": "Pramod B",
-   "gw": 63,
+   "gw": 0,
    "total": 1115,
    "last_rank": 1
   },
@@ -22,7 +22,7 @@
    "entry": 5289,
    "team": "Devil's Own XI",
    "manager": "Chandan Gupta",
-   "gw": 81,
+   "gw": 0,
    "total": 1103,
    "last_rank": 2
   },
@@ -31,79 +31,79 @@
    "entry": 5432670,
    "team": "Babuchak's XI",
    "manager": "Aditya Mehta",
-   "gw": 74,
+   "gw": 0,
    "total": 1079,
-   "last_rank": 5
+   "last_rank": 3
   },
   {
    "rank": 4,
    "entry": 2875701,
    "team": "One Last Season",
    "manager": "Saurabh Kharkar",
-   "gw": 63,
+   "gw": 0,
    "total": 1078,
-   "last_rank": 3
+   "last_rank": 4
   },
   {
    "rank": 5,
    "entry": 7499007,
    "team": "Nuksan FC",
    "manager": "Mustansir Lokhandwala",
-   "gw": 75,
+   "gw": 0,
    "total": 1070,
-   "last_rank": 7
+   "last_rank": 5
   },
   {
    "rank": 6,
    "entry": 2798588,
    "team": "Manchester United FC",
    "manager": "Ali Babwani",
-   "gw": 60,
+   "gw": 0,
    "total": 1066,
-   "last_rank": 4
+   "last_rank": 6
   },
   {
    "rank": 7,
    "entry": 2873635,
    "team": "ManutdForever7",
    "manager": "zoheb lalani",
-   "gw": 85,
+   "gw": 0,
    "total": 1059,
-   "last_rank": 10
+   "last_rank": 7
   },
   {
    "rank": 8,
    "entry": 6246591,
    "team": "Lawade Na Bhojyam",
    "manager": "Faraz Virani",
-   "gw": 72,
+   "gw": 0,
    "total": 1050,
-   "last_rank": 9
+   "last_rank": 8
   },
   {
    "rank": 9,
    "entry": 5445035,
    "team": "Xabi to Win",
    "manager": "Raj Desai",
-   "gw": 49,
+   "gw": 0,
    "total": 1046,
-   "last_rank": 6
+   "last_rank": 9
   },
   {
    "rank": 10,
    "entry": 2894511,
    "team": "Goal Of Duty",
    "manager": "Nirav Patel",
-   "gw": 52,
+   "gw": 0,
    "total": 1043,
-   "last_rank": 8
+   "last_rank": 10
   },
   {
    "rank": 11,
    "entry": 2734531,
    "team": "Grim's XI",
    "manager": "Vikram B",
-   "gw": 55,
+   "gw": 0,
    "total": 1017,
    "last_rank": 11
   },
@@ -112,7 +112,7 @@
    "entry": 4749698,
    "team": "Jungle_King",
    "manager": "Pankit Khant",
-   "gw": 61,
+   "gw": 0,
    "total": 1004,
    "last_rank": 12
   },
@@ -121,7 +121,7 @@
    "entry": 4387682,
    "team": "Tappu Ke Papa",
    "manager": "Hursh Anandwala",
-   "gw": 61,
+   "gw": 0,
    "total": 1002,
    "last_rank": 13
   },
@@ -130,66 +130,66 @@
    "entry": 2108081,
    "team": "Gunners11",
    "manager": "Karan Mankodi",
-   "gw": 73,
+   "gw": 0,
    "total": 990,
-   "last_rank": 15
+   "last_rank": 14
   },
   {
    "rank": 15,
    "entry": 7312337,
    "team": "KhayegaKela",
    "manager": "Jayneel Parikh",
-   "gw": 67,
+   "gw": 0,
    "total": 988,
-   "last_rank": 14
+   "last_rank": 15
   },
   {
    "rank": 16,
    "entry": 4709922,
    "team": "Flames",
    "manager": "Nirav Tony",
-   "gw": 77,
+   "gw": 0,
    "total": 977,
-   "last_rank": 19
+   "last_rank": 16
   },
   {
    "rank": 17,
    "entry": 2942185,
    "team": "House",
    "manager": "Praveen Hosdrug",
-   "gw": 67,
+   "gw": 0,
    "total": 975,
-   "last_rank": 18
+   "last_rank": 17
   },
   {
    "rank": 18,
    "entry": 5363619,
    "team": "Galactic FC",
    "manager": "Vaikrant Pandav",
-   "gw": 63,
+   "gw": 0,
    "total": 973,
-   "last_rank": 17
+   "last_rank": 18
   },
   {
    "rank": 19,
    "entry": 1315673,
    "team": "Ramurai Push",
    "manager": "Sid Damle",
-   "gw": 61,
+   "gw": 0,
    "total": 972,
-   "last_rank": 16
+   "last_rank": 19
   },
   {
    "rank": 20,
    "entry": 7810137,
    "team": "Ganpati Bappa Morya",
    "manager": "Tushar Panchal",
-   "gw": 53,
+   "gw": 0,
    "total": 874,
    "last_rank": 20
   }
  ],
- "chip": null,
+ "chip": "freehit",
  "team": [
   {
    "name": "Verbruggen",
@@ -197,15 +197,15 @@
    "mult": 1,
    "cap": false,
    "vice": false,
-   "points": 7
+   "points": 0
   },
   {
-   "name": "De Cuyper",
-   "club": "BHA",
+   "name": "Elvedi",
+   "club": "LEE",
    "mult": 1,
    "cap": false,
    "vice": false,
-   "points": 10
+   "points": 0
   },
   {
    "name": "Silva",
@@ -213,7 +213,7 @@
    "mult": 1,
    "cap": false,
    "vice": false,
-   "points": 2
+   "points": 0
   },
   {
    "name": "Muharemović",
@@ -221,47 +221,47 @@
    "mult": 1,
    "cap": false,
    "vice": false,
-   "points": 1
+   "points": 0
   },
   {
-   "name": "Wirtz",
-   "club": "LIV",
+   "name": "B.Fernandes",
+   "club": "MUN",
    "mult": 1,
    "cap": false,
    "vice": true,
-   "points": 1
+   "points": 0
   },
   {
-   "name": "Gibbs-White",
-   "club": "NFO",
+   "name": "Palmer",
+   "club": "CHE",
    "mult": 1,
    "cap": false,
    "vice": false,
-   "points": 2
+   "points": 0
   },
   {
-   "name": "Tavernier",
-   "club": "BOU",
+   "name": "Barnes",
+   "club": "NEW",
    "mult": 1,
    "cap": false,
    "vice": false,
-   "points": 2
+   "points": 0
   },
   {
-   "name": "Groß",
-   "club": "BHA",
+   "name": "Rogers",
+   "club": "CHE",
    "mult": 1,
    "cap": false,
    "vice": false,
-   "points": 3
+   "points": 0
   },
   {
-   "name": "N.Jackson",
-   "club": "AVL",
+   "name": "Calvert-Lewin",
+   "club": "LEE",
    "mult": 1,
    "cap": false,
    "vice": false,
-   "points": 9
+   "points": 0
   },
   {
    "name": "Haaland",
@@ -269,15 +269,15 @@
    "mult": 2,
    "cap": true,
    "vice": false,
-   "points": 12
+   "points": 0
   },
   {
-   "name": "Barry",
-   "club": "EVE",
+   "name": "Thiago",
+   "club": "BRE",
    "mult": 1,
    "cap": false,
    "vice": false,
-   "points": 2
+   "points": 0
   },
   {
    "name": "Bentley",
@@ -288,28 +288,28 @@
    "points": 0
   },
   {
-   "name": "Rogers",
-   "club": "CHE",
-   "mult": 0,
-   "cap": false,
-   "vice": false,
-   "points": 5
-  },
-  {
-   "name": "Calafiori",
-   "club": "ARS",
+   "name": "Egan",
+   "club": "HUL",
    "mult": 0,
    "cap": false,
    "vice": false,
    "points": 0
   },
   {
-   "name": "Van Hecke",
-   "club": "TOT",
+   "name": "Crooks",
+   "club": "HUL",
    "mult": 0,
    "cap": false,
    "vice": false,
-   "points": 9
+   "points": 0
+  },
+  {
+   "name": "van Ewijk",
+   "club": "COV",
+   "mult": 0,
+   "cap": false,
+   "vice": false,
+   "points": 0
   }
  ]
 }
