@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-30T16:12:43Z",
+ "generated_utc": "2026-12-30T22:11:14Z",
  "gw": 18,
  "next_deadline": "2027-01-01T18:30:00Z",
  "entry": {
-  "gw_points": 32,
-  "total": 1147,
-  "overall_rank": 67171
+  "gw_points": 101,
+  "total": 1216,
+  "overall_rank": 28768
  },
  "league": [
   {
@@ -13,8 +13,8 @@
    "entry": 3314291,
    "team": "YehBaburaoKaStyleHai",
    "manager": "Pramod B",
-   "gw": 32,
-   "total": 1147,
+   "gw": 101,
+   "total": 1216,
    "last_rank": 1
   },
   {
@@ -22,62 +22,62 @@
    "entry": 5289,
    "team": "Devil's Own XI",
    "manager": "Chandan Gupta",
-   "gw": 29,
-   "total": 1132,
+   "gw": 67,
+   "total": 1170,
    "last_rank": 2
   },
   {
    "rank": 3,
-   "entry": 5432670,
-   "team": "Babuchak's XI",
-   "manager": "Aditya Mehta",
-   "gw": 23,
-   "total": 1102,
-   "last_rank": 3
+   "entry": 6246591,
+   "team": "Lawade Na Bhojyam",
+   "manager": "Faraz Virani",
+   "gw": 108,
+   "total": 1158,
+   "last_rank": 8
   },
   {
    "rank": 4,
-   "entry": 7499007,
-   "team": "Nuksan FC",
-   "manager": "Mustansir Lokhandwala",
-   "gw": 24,
-   "total": 1094,
-   "last_rank": 5
+   "entry": 5432670,
+   "team": "Babuchak's XI",
+   "manager": "Aditya Mehta",
+   "gw": 66,
+   "total": 1145,
+   "last_rank": 3
   },
   {
    "rank": 5,
-   "entry": 2798588,
-   "team": "Manchester United FC",
-   "manager": "Ali Babwani",
-   "gw": 26,
-   "total": 1092,
-   "last_rank": 6
+   "entry": 7499007,
+   "team": "Nuksan FC",
+   "manager": "Mustansir Lokhandwala",
+   "gw": 72,
+   "total": 1142,
+   "last_rank": 5
   },
   {
    "rank": 6,
    "entry": 2875701,
    "team": "One Last Season",
    "manager": "Saurabh Kharkar",
-   "gw": 6,
-   "total": 1084,
+   "gw": 58,
+   "total": 1136,
    "last_rank": 4
   },
   {
    "rank": 7,
-   "entry": 6246591,
-   "team": "Lawade Na Bhojyam",
-   "manager": "Faraz Virani",
-   "gw": 16,
-   "total": 1066,
-   "last_rank": 8
+   "entry": 2798588,
+   "team": "Manchester United FC",
+   "manager": "Ali Babwani",
+   "gw": 65,
+   "total": 1131,
+   "last_rank": 6
   },
   {
    "rank": 8,
    "entry": 2873635,
    "team": "ManutdForever7",
    "manager": "zoheb lalani",
-   "gw": 6,
-   "total": 1065,
+   "gw": 59,
+   "total": 1118,
    "last_rank": 7
   },
   {
@@ -85,71 +85,71 @@
    "entry": 5445035,
    "team": "Xabi to Win",
    "manager": "Raj Desai",
-   "gw": 11,
-   "total": 1057,
+   "gw": 41,
+   "total": 1087,
    "last_rank": 9
   },
   {
    "rank": 10,
-   "entry": 2894511,
-   "team": "Goal Of Duty",
-   "manager": "Nirav Patel",
-   "gw": 14,
-   "total": 1057,
-   "last_rank": 10
-  },
-  {
-   "rank": 11,
    "entry": 2734531,
    "team": "Grim's XI",
    "manager": "Vikram B",
-   "gw": 15,
-   "total": 1032,
+   "gw": 69,
+   "total": 1086,
    "last_rank": 11
   },
   {
-   "rank": 12,
-   "entry": 4749698,
-   "team": "Jungle_King",
-   "manager": "Pankit Khant",
-   "gw": 12,
-   "total": 1016,
-   "last_rank": 12
-  },
-  {
-   "rank": 13,
+   "rank": 11,
    "entry": 4387682,
    "team": "Tappu Ke Papa",
    "manager": "Hursh Anandwala",
-   "gw": 13,
-   "total": 1015,
+   "gw": 72,
+   "total": 1074,
    "last_rank": 13
+  },
+  {
+   "rank": 12,
+   "entry": 2894511,
+   "team": "Goal Of Duty",
+   "manager": "Nirav Patel",
+   "gw": 29,
+   "total": 1072,
+   "last_rank": 10
+  },
+  {
+   "rank": 13,
+   "entry": 1315673,
+   "team": "Ramurai Push",
+   "manager": "Sid Damle",
+   "gw": 84,
+   "total": 1056,
+   "last_rank": 19
   },
   {
    "rank": 14,
    "entry": 2108081,
    "team": "Gunners11",
    "manager": "Karan Mankodi",
-   "gw": 23,
-   "total": 1013,
+   "gw": 64,
+   "total": 1054,
    "last_rank": 14
   },
   {
    "rank": 15,
-   "entry": 7312337,
-   "team": "KhayegaKela",
-   "manager": "Jayneel Parikh",
-   "gw": 24,
-   "total": 1012,
-   "last_rank": 15
+   "entry": 4749698,
+   "team": "Jungle_King",
+   "manager": "Pankit Khant",
+   "gw": 44,
+   "total": 1048,
+   "last_rank": 12
   },
   {
    "rank": 16,
    "entry": 5363619,
    "team": "Galactic FC",
    "manager": "Vaikrant Pandav",
-   "gw": 22,
-   "total": 995,
+   "gw": 74,
+   "total": 1047,
    "last_rank": 18
   },
   {
@@ -157,26 +157,26 @@
    "entry": 4709922,
    "team": "Flames",
    "manager": "Nirav Tony",
-   "gw": 11,
-   "total": 988,
+   "gw": 61,
+   "total": 1038,
    "last_rank": 16
   },
   {
    "rank": 18,
-   "entry": 1315673,
-   "team": "Ramurai Push",
-   "manager": "Sid Damle",
-   "gw": 14,
-   "total": 986,
-   "last_rank": 19
+   "entry": 7312337,
+   "team": "KhayegaKela",
+   "manager": "Jayneel Parikh",
+   "gw": 47,
+   "total": 1035,
+   "last_rank": 15
   },
   {
    "rank": 19,
    "entry": 2942185,
    "team": "House",
    "manager": "Praveen Hosdrug",
-   "gw": 11,
-   "total": 986,
+   "gw": 38,
+   "total": 1013,
    "last_rank": 17
   },
   {
@@ -184,8 +184,8 @@
    "entry": 7810137,
    "team": "Ganpati Bappa Morya",
    "manager": "Tushar Panchal",
-   "gw": 12,
-   "total": 886,
+   "gw": 35,
+   "total": 909,
    "last_rank": 20
   }
  ],
@@ -213,7 +213,7 @@
    "mult": 1,
    "cap": false,
    "vice": false,
-   "points": 0
+   "points": 9
   },
   {
    "name": "Muharemović",
@@ -229,7 +229,7 @@
    "mult": 1,
    "cap": false,
    "vice": true,
-   "points": 0
+   "points": 10
   },
   {
    "name": "Palmer",
@@ -237,7 +237,7 @@
    "mult": 1,
    "cap": false,
    "vice": false,
-   "points": 0
+   "points": 3
   },
   {
    "name": "Barnes",
@@ -245,7 +245,7 @@
    "mult": 1,
    "cap": false,
    "vice": false,
-   "points": 0
+   "points": 15
   },
   {
    "name": "Rogers",
@@ -253,7 +253,7 @@
    "mult": 1,
    "cap": false,
    "vice": false,
-   "points": 0
+   "points": 17
   },
   {
    "name": "Calvert-Lewin",
@@ -277,7 +277,7 @@
    "mult": 1,
    "cap": false,
    "vice": false,
-   "points": 0
+   "points": 15
   },
   {
    "name": "Bentley",
@@ -309,7 +309,7 @@
    "mult": 0,
    "cap": false,
    "vice": false,
-   "points": 0
+   "points": 6
   }
  ]
 }
