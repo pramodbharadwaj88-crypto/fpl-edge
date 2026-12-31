@@ -101,6 +101,12 @@
    "my": 63,
    "model": null,
    "delta": null
+  },
+  {
+   "gw": 18,
+   "my": 98,
+   "model": null,
+   "delta": null
   }
  ],
  "cumulative_delta": 0
