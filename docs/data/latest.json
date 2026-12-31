@@ -1,11 +1,11 @@
 {
- "generated_utc": "2026-12-31T02:47:43Z",
+ "generated_utc": "2026-12-31T11:06:47Z",
  "gw": 18,
  "next_deadline": "2027-01-01T18:30:00Z",
  "entry": {
-  "gw_points": 100,
-  "total": 1215,
-  "overall_rank": 38424
+  "gw_points": 98,
+  "total": 1213,
+  "overall_rank": 41151
  },
  "league": [
   {
@@ -13,8 +13,8 @@
    "entry": 3314291,
    "team": "YehBaburaoKaStyleHai",
    "manager": "Pramod B",
-   "gw": 100,
-   "total": 1215,
+   "gw": 98,
+   "total": 1213,
    "last_rank": 1
   },
   {
@@ -40,8 +40,8 @@
    "entry": 6246591,
    "team": "Lawade Na Bhojyam",
    "manager": "Faraz Virani",
-   "gw": 106,
-   "total": 1156,
+   "gw": 104,
+   "total": 1154,
    "last_rank": 8
   },
   {
@@ -49,8 +49,8 @@
    "entry": 2875701,
    "team": "One Last Season",
    "manager": "Saurabh Kharkar",
-   "gw": 67,
-   "total": 1145,
+   "gw": 69,
+   "total": 1147,
    "last_rank": 4
   },
   {
@@ -58,8 +58,8 @@
    "entry": 7499007,
    "team": "Nuksan FC",
    "manager": "Mustansir Lokhandwala",
-   "gw": 72,
-   "total": 1142,
+   "gw": 68,
+   "total": 1138,
    "last_rank": 5
   },
   {
@@ -85,8 +85,8 @@
    "entry": 5445035,
    "team": "Xabi to Win",
    "manager": "Raj Desai",
-   "gw": 50,
-   "total": 1096,
+   "gw": 52,
+   "total": 1098,
    "last_rank": 9
   },
   {
@@ -100,21 +100,21 @@
   },
   {
    "rank": 11,
-   "entry": 4387682,
-   "team": "Tappu Ke Papa",
-   "manager": "Hursh Anandwala",
-   "gw": 71,
-   "total": 1073,
-   "last_rank": 13
-  },
-  {
-   "rank": 12,
    "entry": 2894511,
    "team": "Goal Of Duty",
    "manager": "Nirav Patel",
-   "gw": 29,
-   "total": 1072,
+   "gw": 35,
+   "total": 1078,
    "last_rank": 10
+  },
+  {
+   "rank": 12,
+   "entry": 4387682,
+   "team": "Tappu Ke Papa",
+   "manager": "Hursh Anandwala",
+   "gw": 69,
+   "total": 1071,
+   "last_rank": 13
   },
   {
    "rank": 13,
@@ -157,8 +157,8 @@
    "entry": 4709922,
    "team": "Flames",
    "manager": "Nirav Tony",
-   "gw": 60,
-   "total": 1037,
+   "gw": 61,
+   "total": 1038,
    "last_rank": 16
   },
   {
@@ -175,8 +175,8 @@
    "entry": 2942185,
    "team": "House",
    "manager": "Praveen Hosdrug",
-   "gw": 37,
-   "total": 1012,
+   "gw": 43,
+   "total": 1018,
    "last_rank": 17
   },
   {
@@ -184,8 +184,8 @@
    "entry": 7810137,
    "team": "Ganpati Bappa Morya",
    "manager": "Tushar Panchal",
-   "gw": 36,
-   "total": 910,
+   "gw": 52,
+   "total": 926,
    "last_rank": 20
   }
  ],
@@ -229,7 +229,7 @@
    "mult": 1,
    "cap": false,
    "vice": true,
-   "points": 10
+   "points": 8
   },
   {
    "name": "Palmer",
